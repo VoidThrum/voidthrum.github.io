@@ -5,9 +5,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="VoidThrum: freelance fullstack engineer. Teaching testers, QA, and beginners to automate with AI, security code review, web apps, and Linux server setup.">
-<meta property="og:title" content="VoidThrum · AI coaching, test automation, code review">
-<meta property="og:description" content="VoidThrum: freelance fullstack engineer. Teaching testers, QA, and beginners to automate with AI, security code review, web apps, and Linux server setup.">
+<meta name="description" content="VoidThrum: freelance fullstack engineer. Helping people who don&#x27;t code build safer, less buggy apps with AI, security review of AI-written code, test automation for testers and QA, web apps, and Linux servers.">
+<meta property="og:title" content="VoidThrum · AI coaching, code review, test automation">
+<meta property="og:description" content="VoidThrum: freelance fullstack engineer. Helping people who don&#x27;t code build safer, less buggy apps with AI, security review of AI-written code, test automation for testers and QA, web apps, and Linux servers.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://voidthrum.github.io/">
 <meta property="og:locale" content="en_US">
@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://voidthrum.github.io/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="VoidThrum · AI coaching, test automation, code review">
+<meta property="og:image:alt" content="VoidThrum · AI coaching, code review, test automation">
 <meta name="twitter:card" content="summary_large_image">
-<title>VoidThrum · AI coaching, test automation, code review</title>
+<title>VoidThrum · AI coaching, code review, test automation</title>
 <link rel="canonical" href="https://voidthrum.github.io/">
 <link rel="alternate" hreflang="en" href="https://voidthrum.github.io/">
 <link rel="alternate" hreflang="vi" href="https://voidthrum.github.io/vi/">
@@ -47,9 +47,9 @@
     </div>
     <div class="hero">
       <div class="hero-text">
-        <p class="eyebrow">Freelance · AI coaching · Test automation · AppSec</p>
+        <p class="eyebrow">Freelance · AI coaching · AppSec · Test automation</p>
         <h1>VoidThrum</h1>
-        <p class="role">Freelance fullstack engineer. I teach testers, QA, and beginners to automate with AI, review code for security problems, build web apps, and set up Linux servers.</p>
+        <p class="role">Freelance fullstack engineer. I help people who can&#x27;t code build apps with AI that are safer and have fewer bugs, and I review AI-written code for security problems. I also teach testers and QA to automate, build web apps, and set up Linux servers.</p>
         <p class="lead">I have written production backends and frontends for many years, mostly in PHP, TypeScript, and Python. I work on Linux every day: I build Docker images and Kubernetes deployments, run security scanning in CI and fix what the scanners find, and package software for Ubuntu and Debian. I take freelance work, from a single lesson or code review to a full build.</p>
         <div class="hero-meta">
           <a class="btn-primary" href="#services">What I can help with</a>
@@ -59,7 +59,7 @@
       <dl class="hero-card" aria-label="Profile summary">
         <div class="hero-card-bar" aria-hidden="true"><span></span><span></span><span></span><code>profile.yml</code></div>
         <div class="kv"><dt>role:</dt><dd>Freelance engineer</dd></div>
-        <div class="kv"><dt>offer:</dt><dd>AI coaching · Test automation · Code review · Builds</dd></div>
+        <div class="kv"><dt>offer:</dt><dd>AI coaching · Code review · Test automation · Builds</dd></div>
         <div class="kv"><dt>ops:</dt><dd>Linux · Docker · Kubernetes · GitLab CI</dd></div>
         <div class="kv"><dt>scan:</dt><dd>Semgrep · Trivy · ZAP · Nuclei</dd></div>
         <div class="kv"><dt>code:</dt><dd>PHP · TypeScript · Python · Rust</dd></div>
@@ -72,14 +72,14 @@
     <div class="container split">
       <div class="split-head">
         <h2>Where building with AI usually gets stuck</h2>
-        <p class="section-note">If you work in QA or testing, or outside software altogether, and build things with AI tools, some of these will sound familiar.</p>
+        <p class="section-note">If you build things with AI tools but don&#x27;t write code yourself, or you work in QA or testing, some of these will sound familiar.</p>
       </div>
       <ol class="pains">
         <li><h3>Stuck before writing anything</h3><p>Node, Python, Git, API keys, and the terminal all have to work before the AI can help, and the error messages make no sense yet.</p></li>
         <li><h3>The AI says it is done</h3><p>It reports success, but the feature does not work, or it only passes the test the AI wrote for itself.</p></li>
         <li><h3>Fix one thing, break another</h3><p>Each new prompt changes code you never mentioned, and the AI keeps going round the same error.</p></li>
-        <li><h3>Tests that fail at random</h3><p>AI-written Playwright or WebdriverIO tests pass on your machine and fail in CI, and you cannot tell whether the bug is in the app or the test.</p></li>
         <li><h3>Not sure it is safe to share</h3><p>API keys sit in the code, anyone with the link can read the data, and nobody has checked the login.</p></li>
+        <li><h3>Tests that fail at random</h3><p>AI-written Playwright or WebdriverIO tests pass on your machine and fail in CI, and you cannot tell whether the bug is in the app or the test.</p></li>
         <li><h3>Nobody to ask</h3><p>Tutorials assume you are already a developer, and asking the AI why something broke gets you another confident guess.</p></li>
       </ol>
     </div>
@@ -99,24 +99,24 @@
           </div>
         </article>
         <article class="service">
-          <div class="service-head"><span class="index">2.</span><h3>Test automation for testers and QA</h3></div>
-          <div class="service-body">
-            <p>If you test by hand and want to automate, I start from the test cases you already have and turn them into Playwright or WebdriverIO scripts with help from AI, then run them in CI on every change. I have written end-to-end tests that run on real Android devices, and helped QA engineers and testers set up AI tools for their daily work.</p>
-            <p class="deliver"><span>You get</span>A working test suite in your repository, a CI job that runs it, and enough practice to add new tests yourself.</p>
-          </div>
-        </article>
-        <article class="service">
-          <div class="service-head"><span class="index">3.</span><h3>Review of AI-written code, and how to review it yourself</h3></div>
+          <div class="service-head"><span class="index">2.</span><h3>Review of AI-written code, and how to review it yourself</h3></div>
           <div class="service-body">
             <p>I review the app you built with AI, point out what will break or leak, and explain why. Then I show you how to spot the same problems yourself: secrets in the code, missing permission checks, unsafe uploads, and outdated packages.</p>
             <p class="deliver"><span>You get</span>Fixes for the risky parts, a review checklist for your codebase, and rules to give your AI assistant so it stops repeating the same mistakes.</p>
           </div>
         </article>
         <article class="service">
-          <div class="service-head"><span class="index">4.</span><h3>Security code review</h3></div>
+          <div class="service-head"><span class="index">3.</span><h3>Security code review</h3></div>
           <div class="service-body">
             <p>I read your code with the problems I have fixed in production in mind: XSS, broken access control between users or tenants, SSRF, leaked secrets, weak sessions, and outdated dependencies. Semgrep, Trivy, gitleaks, and OSV-Scanner do the wide sweep, and I check their findings by hand.</p>
             <p class="deliver"><span>You get</span>A written report with severity, steps to reproduce, and how to fix each issue. I can make the fixes too.</p>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-head"><span class="index">4.</span><h3>Test automation for testers and QA</h3></div>
+          <div class="service-body">
+            <p>If you test by hand and want to automate, I start from the test cases you already have and turn them into Playwright or WebdriverIO scripts with help from AI, then run them in CI on every change. I have written end-to-end tests that run on real Android devices, and helped QA engineers and testers set up AI tools for their daily work.</p>
+            <p class="deliver"><span>You get</span>A working test suite in your repository, a CI job that runs it, and enough practice to add new tests yourself.</p>
           </div>
         </article>
         <article class="service">
